@@ -532,8 +532,15 @@ main:focus {
 
 .app__head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: var(--space-4);
+}
+
+/* The name drops below the icon when large text leaves no room beside it */
+.app__head > div {
+  flex: 1 1 9rem;
+  min-width: 0;
 }
 
 .app__icon {
