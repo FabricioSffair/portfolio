@@ -246,6 +246,89 @@ main:focus {
   color: var(--color-ink);
 }
 
+/* Toptal badge: their artwork and colors, so it ignores the page tokens.
+   Sizes are in px because the text has to stay inside the hexagon. */
+
+.hero__row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
+}
+
+@media (min-width: 48rem) {
+  .hero__row {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .toptal {
+    margin-top: var(--space-5);
+  }
+}
+
+.toptal,
+.toptal__inner {
+  clip-path: polygon(50% 0, 100% 24%, 100% 76%, 50% 100%, 0 76%, 0 24%);
+}
+
+.toptal {
+  flex: none;
+  padding: 6px;
+  background: #25a9ef;
+}
+
+.toptal__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 200px;
+  padding: 24px 0 40px;
+  background: linear-gradient(153deg, #0667ff 18%, #204ecf 40%, #0f256e 80%);
+  color: #ffffff;
+  text-align: center;
+}
+
+.toptal__claim {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.toptal__rule {
+  width: 120px;
+  height: 1px;
+  background: #25a9ef;
+}
+
+.toptal__by {
+  margin-bottom: -6px;
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.toptal__link {
+  padding: 4px 20px;
+  border-radius: 6px;
+  background: #296bff;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 0.5px;
+  text-underline-offset: 2px;
+}
+
+.toptal__link:hover {
+  background: #204ecf;
+  color: #ffffff;
+}
+
+.toptal__link:focus-visible {
+  outline-color: #ffffff;
+}
+
 /* Signature graphic: one ECG trace, P-QRS-T on a flat baseline */
 
 .ecg {
@@ -734,6 +817,7 @@ main:focus {
 
   .skip-link,
   .ecg,
+  .toptal,
   .hero__actions {
     display: none;
   }
